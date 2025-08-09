@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background: url("galxy.webp");
+        background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+        align-items: center;
+        justify-content: center;
+    
+    }
+
+   #nepute{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 900px;
+    width: 900px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation-name: planet-rotate;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count:infinite ;
+ }
+ @keyframes planet-rotate{
+    100%{
+        transform: rotate(360deg);
+    }
+ }
+
+
+
+   #nepute1{
+position: absolute;
+right: 850px;
+
+
+   }
+   #uranus{
+    position: relative;
+    height: 800px;
+    width: 800px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #uranus1{
+position: absolute;
+right: 900px;
+top: 20%;
+left:1px;
+}
+#saturn{
+    position: relative;
+    height: 700px;
+    width: 700px;
+    border-radius: 50%;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #saturn1{
+position: absolute;
+right: 900px;
+top: 5%;
+left:1px;
+}
+#jupiter{
+    position: relative;
+    height: 600px;
+    width: 600px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #jupiter1{
+position: absolute;
+left:-50px;
+
+}
+#mars{
+    position: relative;
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #mars1{
+position: absolute;
+top: -40px;
+
+
+}
+#earth{
+    position: relative;
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #earth1{
+position: absolute;
+left: -50px;}
+#venus{
+    position: relative;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #venus1{
+position: absolute;
+top:1px;
+left: 15px;
+}
+#mercury{
+    position: relative;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   }
+   #mercury1{
+position: absolute;
+top:-25px;
+left: 50px;
+}
+#sun{
+    position: relative;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#sun1{
+    animation-name: sun-rotate;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count:infinite ;
+}
+
+@keyframes sun-rotate{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+
+</style>
+<body>
+    
+    <div id="nepute">
+        <img src="nepute.png" alt=""   id="nepute1"  width="100px">
+            <div id="uranus">
+                <img src="uranus.png" alt=""   id="uranus1"  width="100px">
+                  <div id="saturn">
+                <img src="saturn.png" alt=""   id="saturn1"  width="200px">
+                <div id="jupiter">
+                <img src="jupiter.png" alt=""   id="jupiter1"  width="100px">
+                <div id="jupiter">
+                <img src="jupiter.png" alt=""   id="jupiter1"  width="100px">
+                 <div id="mars">
+                <img src="marss.png" alt=""   id="mars1"  width="100px"> 
+                <div id="earth">
+                <img src="earth.png" alt=""   id="earth1"  width="100px">
+                 <div id="venus">
+                <img src="venus.png" alt=""   id="venus1"  width="70px">
+                <div id="mercury">
+                <img src="mercury.png" alt=""   id="mercury1"  width="70px">
+                <div id="sun">
+                <img src="sun.png" alt=""   id="sun1"  width="150px">
+
+            </div>
+    </div>
+    
+</body>
+</html>
